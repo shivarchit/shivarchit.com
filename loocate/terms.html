@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Loocate — Terms of Service. A free, community-maintained map of washrooms, provided as-is.">
+<title>Loocate — Terms of Service</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  /* Still Water — Loocate's calm default palette, straight from the app. */
+  :root {
+    --bg: #EEF4F2; --card: #FFFFFF; --ink: #1F3D3A; --muted: #4E6660;
+    --teal: #3E8578; --peach: #F7C59F; --ring: #7FB5A8;
+    --park: #CFE6C4; --pond: #BFE0E6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 400 16.5px/1.65 "Nunito", system-ui, sans-serif;
+  }
+  .blob { position: fixed; border-radius: 50%; filter: blur(2px); z-index: 0; }
+  .blob.park { width: 340px; height: 260px; background: var(--park); opacity: .5; top: -80px; right: -120px; }
+  .blob.pond { width: 300px; height: 240px; background: var(--pond); opacity: .5; bottom: -90px; left: -110px; }
+  .wrap { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+  header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+  header svg { flex-shrink: 0; }
+  .word { font-size: 22px; font-weight: 800; letter-spacing: .2px; }
+  nav { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+  nav a {
+    text-decoration: none; color: var(--teal); font-weight: 600; font-size: 14px;
+    padding: 8px 16px; border-radius: 999px; background: var(--card);
+    border: 1.5px solid var(--ring);
+  }
+  nav a[aria-current] { background: var(--teal); color: #fff; border-color: var(--teal); }
+  main {
+    background: var(--card); border-radius: 24px; padding: 36px 34px;
+    box-shadow: 0 10px 30px rgba(31, 61, 58, .08);
+  }
+  h1 { font-size: 30px; font-weight: 800; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+  .meta a { color: var(--teal); }
+  h2 { font-size: 19px; font-weight: 800; margin: 30px 0 8px; display: flex; align-items: center; gap: 9px; }
+  h2::before {
+    content: ""; width: 11px; height: 11px; border-radius: 50%;
+    background: var(--peach); border: 2.5px solid var(--teal); flex-shrink: 0;
+  }
+  p, li { color: var(--ink); }
+  ul { padding-left: 22px; }
+  a { color: var(--teal); }
+  footer { text-align: center; color: var(--muted); font-size: 13.5px; margin-top: 26px; }
+  @media (max-width: 560px) { main { padding: 26px 20px; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<div class="blob park" aria-hidden="true"></div>
+<div class="blob pond" aria-hidden="true"></div>
+<div class="wrap">
+  <header>
+    <svg role="img" aria-label="Loocate roll-pin mark" width="34" height="43" viewBox="0 0 44 56">
+      <path d="M22 54C13 41 7 33 7 22a15 15 0 1 1 30 0c0 11-6 19-15 32Z" fill="#3E8578"/>
+      <circle cx="22" cy="21" r="9.5" fill="#fff"/>
+      <ellipse cx="22" cy="21" rx="3.5" ry="4.2" fill="#EEF4F2" stroke="#1F3D3A" stroke-width="1.3"/>
+    </svg>
+    <span class="word">Loocate</span>
+    <nav aria-label="Legal pages">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html" aria-current="page">Terms</a>
+      <a href="takedown.html">Takedown</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Terms of Service</h1>
+    <p class="meta">Effective December 28, 2026 · Publisher: ArchieLabs · Contact: <a href="mailto:archies.dev.labs@gmail.com">archies.dev.labs@gmail.com</a></p>
+
+    <h2>The deal</h2>
+    <p>Loocate is a free, community-maintained map of washrooms. Information is contributed by users and is provided <strong>as-is</strong>: a washroom may be closed, moved, paid, or less clean than advertised. Verify before you rely on it, especially in an emergency.</p>
+
+    <h2>Your content</h2>
+    <p>By submitting pins, tags, ratings, or photos you grant us a worldwide, royalty-free license to display and distribute them within Loocate. You confirm you have the right to post them.</p>
+    <p>Don&rsquo;t post:</p>
+    <ul>
+      <li>photos of people, or of the inside of occupied facilities</li>
+      <li>private property details without permission</li>
+      <li>spam, ads, offensive content, or deliberately false information</li>
+    </ul>
+    <p>We moderate submissions and may remove content or suspend accounts that break these rules, at our discretion.</p>
+
+    <h2>Reporting content</h2>
+    <p>Every washroom card has a Report action. See our <a href="takedown.html">takedown process</a> for removal requests from property owners and others.</p>
+
+    <h2>Liability</h2>
+    <p>To the maximum extent permitted by law, ArchieLabs is not liable for damages arising from use of the app or reliance on user-contributed information. The service may change or shut down at any time.</p>
+
+    <h2>Governing law</h2>
+    <p>These terms are governed by the laws of India.</p>
+  </main>
+  <footer>Find a loo. Fast. · ArchieLabs</footer>
+</div>
+</body>
+</html>

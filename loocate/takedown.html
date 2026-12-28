@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Loocate — Report &amp; Takedown Process. How to report a listing or request removal.">
+<title>Loocate — Report &amp; Takedown</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  /* Still Water — Loocate's calm default palette, straight from the app. */
+  :root {
+    --bg: #EEF4F2; --card: #FFFFFF; --ink: #1F3D3A; --muted: #4E6660;
+    --teal: #3E8578; --peach: #F7C59F; --ring: #7FB5A8;
+    --park: #CFE6C4; --pond: #BFE0E6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 400 16.5px/1.65 "Nunito", system-ui, sans-serif;
+  }
+  .blob { position: fixed; border-radius: 50%; filter: blur(2px); z-index: 0; }
+  .blob.park { width: 340px; height: 260px; background: var(--park); opacity: .5; top: -80px; right: -120px; }
+  .blob.pond { width: 300px; height: 240px; background: var(--pond); opacity: .5; bottom: -90px; left: -110px; }
+  .wrap { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+  header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+  header svg { flex-shrink: 0; }
+  .word { font-size: 22px; font-weight: 800; letter-spacing: .2px; }
+  nav { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+  nav a {
+    text-decoration: none; color: var(--teal); font-weight: 600; font-size: 14px;
+    padding: 8px 16px; border-radius: 999px; background: var(--card);
+    border: 1.5px solid var(--ring);
+  }
+  nav a[aria-current] { background: var(--teal); color: #fff; border-color: var(--teal); }
+  main {
+    background: var(--card); border-radius: 24px; padding: 36px 34px;
+    box-shadow: 0 10px 30px rgba(31, 61, 58, .08);
+  }
+  h1 { font-size: 30px; font-weight: 800; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+  .meta a { color: var(--teal); }
+  h2 { font-size: 19px; font-weight: 800; margin: 30px 0 8px; display: flex; align-items: center; gap: 9px; }
+  h2::before {
+    content: ""; width: 11px; height: 11px; border-radius: 50%;
+    background: var(--peach); border: 2.5px solid var(--teal); flex-shrink: 0;
+  }
+  p, li { color: var(--ink); }
+  ul, ol { padding-left: 22px; }
+  a { color: var(--teal); }
+  footer { text-align: center; color: var(--muted); font-size: 13.5px; margin-top: 26px; }
+  @media (max-width: 560px) { main { padding: 26px 20px; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<div class="blob park" aria-hidden="true"></div>
+<div class="blob pond" aria-hidden="true"></div>
+<div class="wrap">
+  <header>
+    <svg role="img" aria-label="Loocate roll-pin mark" width="34" height="43" viewBox="0 0 44 56">
+      <path d="M22 54C13 41 7 33 7 22a15 15 0 1 1 30 0c0 11-6 19-15 32Z" fill="#3E8578"/>
+      <circle cx="22" cy="21" r="9.5" fill="#fff"/>
+      <ellipse cx="22" cy="21" rx="3.5" ry="4.2" fill="#EEF4F2" stroke="#1F3D3A" stroke-width="1.3"/>
+    </svg>
+    <span class="word">Loocate</span>
+    <nav aria-label="Legal pages">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="takedown.html" aria-current="page">Takedown</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Report &amp; Takedown Process</h1>
+    <p class="meta">Publisher: ArchieLabs · Contact: <a href="mailto:archies.dev.labs@gmail.com">archies.dev.labs@gmail.com</a></p>
+
+    <h2>In-app reports (fastest)</h2>
+    <p>Every washroom card has a <strong>Report</strong> action. Reports flag the listing for moderator review; repeatedly reported listings are hidden pending review.</p>
+
+    <h2>Removal requests (property owners, privacy, legal)</h2>
+    <p>Email <a href="mailto:archies.dev.labs@gmail.com">archies.dev.labs@gmail.com</a> with:</p>
+    <ol>
+      <li>Link or name/location of the listing (a screenshot helps)</li>
+      <li>Who you are and your relationship to the place (e.g. owner, manager)</li>
+      <li>Why it should be removed or corrected</li>
+    </ol>
+    <p>We aim to respond within <strong>7 days</strong>. Valid requests result in removal or correction of the listing and associated photos.</p>
+
+    <h2>Photo takedowns</h2>
+    <p>Photos pass moderation before publication, but if one slips through that shows a person, private property, or anything else it shouldn&rsquo;t, email us — photo takedowns are prioritized.</p>
+
+    <h2>Counter-process</h2>
+    <p>If your content was removed and you believe that was a mistake, reply to the removal notice and we&rsquo;ll take a second look.</p>
+  </main>
+  <footer>Find a loo. Fast. · ArchieLabs</footer>
+</div>
+</body>
+</html>

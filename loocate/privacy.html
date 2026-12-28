@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Loocate — Privacy Policy. A free, community-mapped washroom finder. No ads, no analytics, no data sale.">
+<title>Loocate — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  /* Still Water — Loocate's calm default palette, straight from the app. */
+  :root {
+    --bg: #EEF4F2; --card: #FFFFFF; --ink: #1F3D3A; --muted: #4E6660;
+    --teal: #3E8578; --peach: #F7C59F; --ring: #7FB5A8;
+    --park: #CFE6C4; --pond: #BFE0E6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 400 16.5px/1.65 "Nunito", system-ui, sans-serif;
+  }
+  .blob { position: fixed; border-radius: 50%; filter: blur(2px); z-index: 0; }
+  .blob.park { width: 340px; height: 260px; background: var(--park); opacity: .5; top: -80px; right: -120px; }
+  .blob.pond { width: 300px; height: 240px; background: var(--pond); opacity: .5; bottom: -90px; left: -110px; }
+  .wrap { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+  header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+  header svg { flex-shrink: 0; }
+  .word { font-size: 22px; font-weight: 800; letter-spacing: .2px; }
+  nav { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+  nav a {
+    text-decoration: none; color: var(--teal); font-weight: 600; font-size: 14px;
+    padding: 8px 16px; border-radius: 999px; background: var(--card);
+    border: 1.5px solid var(--ring);
+  }
+  nav a[aria-current] { background: var(--teal); color: #fff; border-color: var(--teal); }
+  main {
+    background: var(--card); border-radius: 24px; padding: 36px 34px;
+    box-shadow: 0 10px 30px rgba(31, 61, 58, .08);
+  }
+  h1 { font-size: 30px; font-weight: 800; margin: 0 0 4px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+  .meta a { color: var(--teal); }
+  h2 { font-size: 19px; font-weight: 800; margin: 30px 0 8px; display: flex; align-items: center; gap: 9px; }
+  h2::before {
+    content: ""; width: 11px; height: 11px; border-radius: 50%;
+    background: var(--peach); border: 2.5px solid var(--teal); flex-shrink: 0;
+  }
+  p, li { color: var(--ink); }
+  ul { padding-left: 22px; }
+  a { color: var(--teal); }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; min-width: 560px; }
+  th { text-align: left; color: var(--teal); font-weight: 800; padding: 8px 10px 8px 0; }
+  td { padding: 9px 10px 9px 0; border-top: 1.5px dashed var(--ring); vertical-align: top; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  footer { text-align: center; color: var(--muted); font-size: 13.5px; margin-top: 26px; }
+  @media (max-width: 560px) { main { padding: 26px 20px; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<div class="blob park" aria-hidden="true"></div>
+<div class="blob pond" aria-hidden="true"></div>
+<div class="wrap">
+  <header>
+    <svg role="img" aria-label="Loocate roll-pin mark" width="34" height="43" viewBox="0 0 44 56">
+      <path d="M22 54C13 41 7 33 7 22a15 15 0 1 1 30 0c0 11-6 19-15 32Z" fill="#3E8578"/>
+      <circle cx="22" cy="21" r="9.5" fill="#fff"/>
+      <ellipse cx="22" cy="21" rx="3.5" ry="4.2" fill="#EEF4F2" stroke="#1F3D3A" stroke-width="1.3"/>
+    </svg>
+    <span class="word">Loocate</span>
+    <nav aria-label="Legal pages">
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="takedown.html">Takedown</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective December 28, 2026 · Publisher: ArchieLabs · Contact: <a href="mailto:archies.dev.labs@gmail.com">archies.dev.labs@gmail.com</a></p>
+
+    <p>Loocate is a free, community-driven washroom finder. We collect the minimum needed to run it. No ads, no analytics SDKs, no data sale. Ever.</p>
+
+    <h2>What we collect</h2>
+    <div class="scroll">
+    <table>
+      <tr><th>Data</th><th>Why</th><th>Where it lives</th></tr>
+      <tr><td>Account</td><td>Google sign-in (name, email, avatar) — sign-in and attributing your contributions</td><td>Supabase (our backend)</td></tr>
+      <tr><td>Location</td><td>Showing washrooms near you, distance sorting</td><td>Used live on your device; your search location is sent to our server only to answer &ldquo;what&rsquo;s nearby&rdquo; and is not stored</td></tr>
+      <tr><td>Content you add</td><td>Washroom pins, tags, ratings, reports, photos — the whole point of the app</td><td>Supabase; public to other users once approved</td></tr>
+      <tr><td>Saved washrooms</td><td>Your private &ldquo;shelf&rdquo;</td><td>Supabase, visible only to you</td></tr>
+      <tr><td>Profile photo</td><td>Optional; shown on your own profile only</td><td>Supabase storage</td></tr>
+      <tr><td>Offline cache</td><td>Showing your last results when you have no signal</td><td>Only on your device, in the app&rsquo;s private storage; tied to your account, never shown after 24 hours (and deleted when found expired), excluded from Android device backups, and never includes your coordinates</td></tr>
+    </table>
+    </div>
+
+    <h2>What we do NOT collect</h2>
+    <ul>
+      <li>No background location. Location is used only while the app is open.</li>
+      <li>No contacts, no advertising ID, no device fingerprinting.</li>
+      <li>No third-party analytics or ad networks.</li>
+    </ul>
+
+    <h2>Photos and moderation</h2>
+    <p>Photos and tags you submit pass human moderation before other users see them. Photo files are stored under random, opaque names that reveal nothing about who uploaded them.</p>
+
+    <h2>Notifications</h2>
+    <p>The &ldquo;walk back&rdquo; reminder is a local notification generated on your device. We do not send marketing push notifications.</p>
+
+    <h2>Sharing</h2>
+    <p>We share nothing with third parties except our infrastructure provider (Supabase, which hosts the database and storage) and Google (sign-in). Content you publish (pins, ratings, photos) is visible to all users by design.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Delete your account in-app (Profile → Delete account) or email us. Account data and private data (shelf, profile photo) are deleted. Community contributions (pins, ratings) may remain, detached from your identity, so the map stays useful for everyone.</p>
+
+    <h2>Children</h2>
+    <p>Loocate is not directed at children under 13. Don&rsquo;t use it if you&rsquo;re under the age of digital consent in your country.</p>
+
+    <h2>Changes</h2>
+    <p>We&rsquo;ll update this page and bump the effective date when the policy changes.</p>
+  </main>
+  <footer>Find a loo. Fast. · ArchieLabs</footer>
+</div>
+</body>
+</html>
